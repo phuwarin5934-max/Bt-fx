@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forex Replay Tester</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Library สำหรับสร้างกราฟ -->
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+
+<body>
+
+    <h1>📈 Forex Replay Tester</h1>
+
+    <div id="chart"></div>
+
+    <div class="controls">
+
+        <button id="prev">
+            ◀ Previous
+        </button>
+
+        <button id="next">
+            Next Candle ▶
+        </button>
+
+        <button id="play">
+            ▶ Play
+        </button>
+
+        <button id="pause">
+            ⏸ Pause
+        </button>
+
+    </div>
+
+
+    <div class="info">
+        <p>
+            Candle:
+            <span id="candleNumber">0</span>
+        </p>
+
+        <p>
+            Price:
+            <span id="price">-</span>
+        </p>
+    </div>
+
+
+    <script src="replay.js"></script>
+
+</body>
+</html>
