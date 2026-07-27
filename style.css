@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin: 15px;
+    font-size: 24px;
+}
+
+
+#chart {
+    width: 95%;
+    height: 500px;
+    margin: auto;
+    border: 1px solid #333;
+}
+
+
+.controls {
+    margin-top: 20px;
+}
+
+
+button {
+    padding: 12px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+.info {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+
+span {
+    color: #22c55e;
+    font-weight: bold;
+}
